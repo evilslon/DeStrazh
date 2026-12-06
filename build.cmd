@@ -2,7 +2,7 @@
 setlocal
 cd /d "%~dp0"
 
-where dotnet >nul 2>nul
+dotnet --version >nul 2>nul
 if errorlevel 1 (
     echo .NET SDK not found.
     echo Install the .NET SDK, then run build.cmd again.
