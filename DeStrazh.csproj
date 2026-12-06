@@ -5,6 +5,12 @@
     <LangVersion>6</LangVersion>
     <AssemblyName>DeStrazh</AssemblyName>
     <RootNamespace>DeStrazh</RootNamespace>
+    <Version>0.3.0.0</Version>
+    <AssemblyVersion>0.3.0.0</AssemblyVersion>
+    <FileVersion>0.3.0.0</FileVersion>
+    <InformationalVersion>0.3</InformationalVersion>
+    <Product>DeStrazh</Product>
+    <Description>Декодирование видеофайлов с ПВР Страж ПВР-05</Description>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>disable</Nullable>
   </PropertyGroup>
